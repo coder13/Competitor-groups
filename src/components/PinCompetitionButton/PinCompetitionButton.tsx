@@ -1,3 +1,6 @@
+import { faBookmark as faBookmarkOutline } from '@fortawesome/free-regular-svg-icons/faBookmark';
+import { faBookmark } from '@fortawesome/free-solid-svg-icons/faBookmark';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useTranslation } from 'react-i18next';
 import { usePinnedCompetitions } from '@/hooks/UsePinnedCompetitions';
 import { useCompetition } from '@/hooks/queries/useCompetition';
@@ -25,9 +28,9 @@ export const PinCompetitionButton = ({ competitionId }: { competitionId: string 
         }}
         disabled={!data && !error}>
         {isPinned ? (
-          <span className="fa fa-bookmark text-yellow-500" aria-hidden="true" />
+          <FontAwesomeIcon icon={faBookmark} className="text-yellow-500" />
         ) : (
-          <span className="fa-regular fa-bookmark" aria-hidden="true" />
+          <FontAwesomeIcon icon={faBookmarkOutline} />
         )}
       </Button>
     </div>

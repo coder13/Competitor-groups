@@ -1,3 +1,5 @@
+import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons/faArrowUpRightFromSquare';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect } from 'react';
 import { Container, ExternalLink } from '@/components';
 import { useCompetition } from '@/hooks/queries/useCompetition';
@@ -40,7 +42,7 @@ export function CompetitionInformationContainer({
               <br />
               {data?.city}
             </span>
-            <i className="fa fa-solid fa-arrow-up-right-from-square m-0" />
+            <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="m-0" />
           </a>
           <p className="type-body">{data?.venue_details}</p>
         </div>

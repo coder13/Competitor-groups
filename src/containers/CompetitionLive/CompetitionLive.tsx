@@ -1,3 +1,5 @@
+import { faTowerBroadcast } from '@fortawesome/free-solid-svg-icons/faTowerBroadcast';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Container, NotifyCompConnectionStatus } from '@/components';
 import { LiveActivities } from '@/containers/LiveActivities';
 
@@ -9,7 +11,7 @@ export function CompetitionLiveContainer({ competitionId }: CompetitionLiveConta
   return (
     <Container>
       <div className="p-2">
-        <i className="fa fa-tower-broadcast mr-1 text-green-500 type-heading" />
+        <FontAwesomeIcon icon={faTowerBroadcast} className="mr-1 text-green-500 type-heading" />
         <span className="type-heading">Live Activities </span>
       </div>
       <NotifyCompConnectionStatus className="mx-2" />

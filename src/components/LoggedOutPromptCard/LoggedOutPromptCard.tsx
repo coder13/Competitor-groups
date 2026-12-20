@@ -1,3 +1,5 @@
+import { faUser } from '@fortawesome/free-solid-svg-icons/faUser';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/Button';
 
@@ -17,7 +19,7 @@ export function LoggedOutPromptCard({ onLogin }: LoggedOutPromptCardProps) {
         </div>
         <div>
           <Button className="items-center justify-center w-full sm:w-auto" onClick={onLogin}>
-            <i className="fa fa-user" aria-hidden="true" />
+            <FontAwesomeIcon icon={faUser} />
             <span className="leading-none">{t('common.login')}</span>
           </Button>
         </div>

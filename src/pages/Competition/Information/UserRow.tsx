@@ -1,3 +1,6 @@
+import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons/faArrowUpRightFromSquare';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+
 export const UserRow = ({ user }: { user: User }) => {
   const avatarUrl = user.avatar?.thumb_url;
 
@@ -16,7 +19,7 @@ export const UserRow = ({ user }: { user: User }) => {
         </div>
         {user.wca_id && (
           <div className="flex items-center p-2">
-            <i className="m-0 fa fa-solid fa-arrow-up-right-from-square" />
+            <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="m-0" />
           </div>
         )}
       </a>
