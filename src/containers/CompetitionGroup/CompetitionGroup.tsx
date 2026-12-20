@@ -1,3 +1,6 @@
+import { faArrowLeft } from '@fortawesome/free-solid-svg-icons/faArrowLeft';
+import { faArrowRight } from '@fortawesome/free-solid-svg-icons/faArrowRight';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { ActivityCode } from '@wca/helpers';
 import classNames from 'classnames';
 import { Fragment, useCallback, useEffect } from 'react';
@@ -164,7 +167,10 @@ export function CompetitionGroupContainer({
                   'group cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700': prev,
                 },
               )}>
-              <span className="fa fa-arrow-left self-center mr-2 transition-all group-hover:-translate-x-2" />
+              <FontAwesomeIcon
+                icon={faArrowLeft}
+                className="self-center mr-2 transition-all group-hover:-translate-x-2"
+              />
               {t('competition.groups.previousGroup')}
             </LinkComponent>
             <LinkComponent
@@ -176,7 +182,10 @@ export function CompetitionGroupContainer({
                 },
               )}>
               {t('competition.groups.nextGroup')}
-              <span className="fa fa-arrow-right self-center ml-2 transition-all group-hover:translate-x-2" />
+              <FontAwesomeIcon
+                icon={faArrowRight}
+                className="self-center ml-2 transition-all group-hover:translate-x-2"
+              />
             </LinkComponent>
           </div>
           <div className="flex flex-col space-y-1">
@@ -289,7 +298,10 @@ export function CompetitionGroupContainer({
                   'group cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700': prev,
                 },
               )}>
-              <span className="fa fa-arrow-left self-center mr-2 transition-all group-hover:-translate-x-2" />
+              <FontAwesomeIcon
+                icon={faArrowLeft}
+                className="self-center mr-2 transition-all group-hover:-translate-x-2"
+              />
               {t('competition.groups.previousGroup')}
             </LinkComponent>
             <LinkComponent
@@ -301,7 +313,10 @@ export function CompetitionGroupContainer({
                 },
               )}>
               {t('competition.groups.nextGroup')}
-              <span className="fa fa-arrow-right self-center ml-2 transition-all group-hover:translate-x-2" />
+              <FontAwesomeIcon
+                icon={faArrowRight}
+                className="self-center ml-2 transition-all group-hover:translate-x-2"
+              />
             </LinkComponent>
           </div>
           <div className="flex flex-col -mx-2">

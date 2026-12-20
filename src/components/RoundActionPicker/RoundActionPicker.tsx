@@ -1,3 +1,5 @@
+import { faChevronRight } from '@fortawesome/free-solid-svg-icons/faChevronRight';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
 import { AnchorLink } from '@/lib/linkRenderer';
 import { RoundActionPickerEvent, RoundActionPickerMode, RoundActionPickerProps } from './types';
@@ -115,7 +117,7 @@ export function RoundActionPicker({
                     resultStatus={round.resultStatus}
                   />
                   <span className="sr-only">{config.actionLabel}</span>
-                  <span className="fa fa-chevron-right text-muted" aria-hidden="true" />
+                  <FontAwesomeIcon icon={faChevronRight} className="text-muted" />
                 </span>
               </LinkComponent>
             ))}

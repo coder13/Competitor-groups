@@ -1,3 +1,6 @@
+import { faBookmark } from '@fortawesome/free-solid-svg-icons/faBookmark';
+import { faChevronRight } from '@fortawesome/free-solid-svg-icons/faChevronRight';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Person } from '@wca/helpers';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
@@ -37,7 +40,7 @@ export const CompetitorListItem = ({
             {highlight && (
               <span className="type-body-sm text-muted">
                 {t('competition.competitors.viewMyAssignments')}{' '}
-                <i className="type-meta fa fa-chevron-right" />
+                <FontAwesomeIcon icon={faChevronRight} className="type-meta" />
               </span>
             )}
           </div>
@@ -53,7 +56,10 @@ export const CompetitorListItem = ({
           ) : null}
           {bookmarked && !currentAssignmentCode && (
             <div className="flex items-center flex-shrink type-title">
-              <span className="text-[1.25rem] text-yellow-500 text-md fa fa-bookmark" />
+              <FontAwesomeIcon
+                icon={faBookmark}
+                className="text-[1.25rem] text-yellow-500 text-md"
+              />
             </div>
           )}
         </div>

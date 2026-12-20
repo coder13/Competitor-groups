@@ -1,3 +1,5 @@
+import { faTowerBroadcast } from '@fortawesome/free-solid-svg-icons/faTowerBroadcast';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect } from 'react';
 import { Container } from '@/components';
 
@@ -64,7 +66,10 @@ export default function LiveActivitiesAbout() {
           <div className="space-y-2 border-y border-tertiary-weak py-4">
             <div className="flex items-center justify-between gap-4">
               <div>
-                <i className="fa fa-tower-broadcast mr-1 text-green-500 type-heading" />
+                <FontAwesomeIcon
+                  icon={faTowerBroadcast}
+                  className="mr-1 text-green-500 type-heading"
+                />
                 <span className="type-heading">Live Activities </span>
                 <span className="type-meta align-super">Powered by NotifyComp</span>
               </div>

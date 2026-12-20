@@ -1,3 +1,6 @@
+import { faArrowLeft } from '@fortawesome/free-solid-svg-icons/faArrowLeft';
+import { faArrowRight } from '@fortawesome/free-solid-svg-icons/faArrowRight';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
 import { Container } from '@/components/Container';
 import { NotifyCompConnectionStatus } from '@/components/NotifyCompConnectionStatus';
@@ -190,7 +193,7 @@ export function NotifyCompRemoteBar({ competitionId }: NotifyCompRemoteBarProps)
                 onClick={() => {
                   void runSwitch('previous');
                 }}>
-                <span className="fa fa-arrow-left" aria-hidden="true" />
+                <FontAwesomeIcon icon={faArrowLeft} />
               </button>
 
               <button
@@ -218,7 +221,7 @@ export function NotifyCompRemoteBar({ competitionId }: NotifyCompRemoteBarProps)
                 onClick={() => {
                   void runSwitch('next');
                 }}>
-                <span className="fa fa-arrow-right" aria-hidden="true" />
+                <FontAwesomeIcon icon={faArrowRight} />
               </button>
             </div>
 

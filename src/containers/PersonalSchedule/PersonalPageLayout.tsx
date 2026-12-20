@@ -1,3 +1,8 @@
+import type { IconDefinition } from '@fortawesome/fontawesome-svg-core';
+import { faCalendarDays } from '@fortawesome/free-solid-svg-icons/faCalendarDays';
+import { faChartSimple } from '@fortawesome/free-solid-svg-icons/faChartSimple';
+import { faTrophy } from '@fortawesome/free-solid-svg-icons/faTrophy';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Person } from '@wca/helpers';
 import classNames from 'classnames';
 import { useTranslation } from 'react-i18next';
@@ -16,7 +21,7 @@ interface PersonalPageLayoutProps {
 
 interface PersonalPageTab {
   id: PersonalPage;
-  iconClassName: string;
+  icon: IconDefinition;
   label: string;
   to: string;
 }
@@ -27,13 +32,13 @@ const usePersonalPageTabs = (competitionId: string, person: Person) => {
   return [
     {
       id: 'schedule',
-      iconClassName: 'fa-calendar-days',
+      icon: faCalendarDays,
       label: t('competition.personalSchedule.schedule'),
       to: `/competitions/${competitionId}/persons/${person.registrantId}`,
     },
     {
       id: 'results',
-      iconClassName: 'fa-chart-simple',
+      icon: faChartSimple,
       label: t('competition.personalSchedule.results'),
       to: `/competitions/${competitionId}/persons/${person.registrantId}/results`,
     },
@@ -41,7 +46,7 @@ const usePersonalPageTabs = (competitionId: string, person: Person) => {
       ? [
           {
             id: 'records' as const,
-            iconClassName: 'fa-trophy',
+            icon: faTrophy,
             label: t('competition.personalSchedule.records'),
             to: `/competitions/${competitionId}/persons/${person.registrantId}/records`,
           },
@@ -74,7 +79,7 @@ function PersonalPageTabs({
                   'text-muted': !isActive,
                 },
               )}>
-              <span className={`fa ${tab.iconClassName}`} aria-hidden="true" />
+              <FontAwesomeIcon icon={tab.icon} />
               <span className="truncate">{tab.label}</span>
             </Link>
           );

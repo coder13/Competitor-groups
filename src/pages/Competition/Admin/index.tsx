@@ -1,3 +1,5 @@
+import { faChevronRight } from '@fortawesome/free-solid-svg-icons/faChevronRight';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Container, NoteBox } from '@/components';
@@ -44,7 +46,7 @@ export default function CompetitionAdmin() {
                       <div className="type-body-sm text-subtle">{adminDescriptions[itemId]}</div>
                     )}
                   </div>
-                  <i className="fa fa-chevron-right shrink-0 text-muted" aria-hidden="true" />
+                  <FontAwesomeIcon icon={faChevronRight} className="shrink-0 text-muted" />
                 </div>
               </Link>
             );
