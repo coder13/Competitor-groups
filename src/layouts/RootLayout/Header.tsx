@@ -1,3 +1,6 @@
+import { faGear } from '@fortawesome/free-solid-svg-icons/faGear';
+import { faHome } from '@fortawesome/free-solid-svg-icons/faHome';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useQueryClient } from '@tanstack/react-query';
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
@@ -56,7 +59,7 @@ export default function Header() {
     <header className="z-20 flex items-center w-full h-12 p-2 shadow-md print:hidden bg-panel">
       <div className="flex items-center space-x-1">
         <Link to="/" className="link-inline" aria-label={t('common.home')}>
-          <i className="fa fa-home" aria-hidden="true" />
+          <FontAwesomeIcon icon={faHome} />
         </Link>
         {competitionId && <span className="text-tertiary">{' / '}</span>}
         {competitionId && (
@@ -106,7 +109,7 @@ export default function Header() {
             {t('common.login')}
           </button>
           <Link to="/settings" className="link-inline" aria-label={t('header.settings')}>
-            <i className="fa fa-gear" aria-hidden="true" />
+            <FontAwesomeIcon icon={faGear} />
           </Link>
         </div>
       )}

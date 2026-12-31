@@ -1,3 +1,6 @@
+import { faArrowLeft } from '@fortawesome/free-solid-svg-icons/faArrowLeft';
+import { faArrowRight } from '@fortawesome/free-solid-svg-icons/faArrowRight';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Activity, AssignmentCode, Person } from '@wca/helpers';
 import classNames from 'classnames';
 import { useCallback, useEffect, useMemo } from 'react';
@@ -299,7 +302,10 @@ export function EventActivity({
                   'hover:bg-gray-100 dark:hover:bg-gray-700 group cursor-pointer': prev,
                 },
               )}>
-              <span className="self-center mr-2 transition-all fa fa-arrow-left group-hover:-translate-x-2" />
+              <FontAwesomeIcon
+                icon={faArrowLeft}
+                className="self-center mr-2 transition-all group-hover:-translate-x-2"
+              />
               {t('competition.groups.previousGroup')}
             </LinkComponent>
             <LinkComponent
@@ -312,7 +318,10 @@ export function EventActivity({
                 },
               )}>
               {t('competition.groups.nextGroup')}
-              <span className="self-center ml-2 transition-all fa fa-arrow-right group-hover:translate-x-2" />
+              <FontAwesomeIcon
+                icon={faArrowRight}
+                className="self-center ml-2 transition-all group-hover:translate-x-2"
+              />
             </LinkComponent>
           </div>
 

@@ -3,6 +3,7 @@
   "name": "competition-groups-beta",
   "main": "./cloudflare/worker.ts",
   "compatibility_date": "2026-11-23",
+  "previews": {},
   "routes": [
     {
       "pattern": "beta.competitiongroups.com",

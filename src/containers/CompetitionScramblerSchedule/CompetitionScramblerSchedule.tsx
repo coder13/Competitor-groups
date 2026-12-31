@@ -1,3 +1,5 @@
+import { faChevronRight } from '@fortawesome/free-solid-svg-icons/faChevronRight';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import flatMap from 'lodash.flatmap';
 import { Fragment, useCallback, useEffect, useMemo, useState } from 'react';
 import { ErrorBoundary } from 'react-error-boundary';
@@ -149,7 +151,7 @@ export function CompetitionScramblerScheduleContainer({
                                 .join(', ')}
                             </td>
                             <td className="table-cell-sm print:hidden text-right">
-                              <i className="type-meta fa fa-chevron-right" />
+                              <FontAwesomeIcon icon={faChevronRight} className="type-meta" />
                             </td>
                           </LinkComponent>
                         );

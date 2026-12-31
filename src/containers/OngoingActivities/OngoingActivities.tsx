@@ -1,3 +1,5 @@
+import { faTowerBroadcast } from '@fortawesome/free-solid-svg-icons/faTowerBroadcast';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Link } from 'react-router-dom';
 import { ActivityRow } from '@/components';
 import { useOngoingActivities } from '@/hooks/useOngoingActivities';
@@ -34,7 +36,7 @@ export const OngoingActivities = ({ competitionId }: OngoingActivitiesProps) => 
     <div className="my-1 p-2">
       <h1 className="drop-shadow-sm flex justify-between">
         <div>
-          <i className="fa fa-tower-broadcast mr-1 text-green-500 type-heading" />
+          <FontAwesomeIcon icon={faTowerBroadcast} className="mr-1 text-green-500 type-heading" />
           <span className="type-heading">Live Activities </span>
           <span className="type-meta align-super">Powered by NotifyComp</span>
         </div>
