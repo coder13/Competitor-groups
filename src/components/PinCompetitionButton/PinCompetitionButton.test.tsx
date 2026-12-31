@@ -27,11 +27,13 @@ it('exposes a named bookmark toggle and updates its pressed state after pinning/
   const { rerender } = render(<PinCompetitionButton competitionId={mockCompetition.id} />);
   const button = screen.getByRole('button', { name: 'Bookmark competition', pressed: false });
 
+  expect(button.querySelector('svg[data-icon="bookmark"]')).toHaveAttribute('data-prefix', 'far');
   fireEvent.click(button);
   expect(mockPin).toHaveBeenCalledWith(mockCompetition);
 
   mockPinned = true;
   rerender(<PinCompetitionButton competitionId={mockCompetition.id} />);
+  expect(button.querySelector('svg[data-icon="bookmark"]')).toHaveAttribute('data-prefix', 'fas');
   fireEvent.click(screen.getByRole('button', { name: 'Bookmark competition', pressed: true }));
   expect(mockUnpin).toHaveBeenCalledWith(mockCompetition.id);
 

@@ -1,3 +1,5 @@
+import { faArrowUpRightFromSquare } from '@fortawesome/free-solid-svg-icons/faArrowUpRightFromSquare';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
 
 export function ExternalLink({
@@ -16,7 +18,7 @@ export function ExternalLink({
       rel="noreferrer"
       className={classNames('link-external', className)}>
       {children}
-      <i className="m-0 fa fa-solid fa-arrow-up-right-from-square" />
+      <FontAwesomeIcon icon={faArrowUpRightFromSquare} className="m-0" />
     </a>
   );
 }

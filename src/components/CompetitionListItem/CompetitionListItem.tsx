@@ -1,3 +1,6 @@
+import { faBookmark } from '@fortawesome/free-solid-svg-icons/faBookmark';
+import { faTowerBroadcast } from '@fortawesome/free-solid-svg-icons/faTowerBroadcast';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import classNames from 'classnames';
 import { hasFlag } from 'country-flag-icons';
 import getUnicodeFlagIcon from 'country-flag-icons/unicode';
@@ -55,12 +58,12 @@ export const CompetitionListItem = ({
       </div>
       {isLive && (
         <div className="flex items-center flex-shrink px-2 type-title">
-          <span className="text-green-500 fa fa-tower-broadcast" />
+          <FontAwesomeIcon icon={faTowerBroadcast} className="text-green-500" />
         </div>
       )}
       {isBookmarked && !isLive && (
         <div className="flex items-center flex-shrink px-2 type-title">
-          <span className="text-yellow-500 fa fa-bookmark" />
+          <FontAwesomeIcon icon={faBookmark} className="text-yellow-500" />
         </div>
       )}
     </Item>

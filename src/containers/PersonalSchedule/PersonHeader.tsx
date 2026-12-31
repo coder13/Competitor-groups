@@ -1,3 +1,6 @@
+import { faBookmark as faBookmarkOutline } from '@fortawesome/free-regular-svg-icons/faBookmark';
+import { faBookmark } from '@fortawesome/free-solid-svg-icons/faBookmark';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { Person } from '@wca/helpers';
 import classNames from 'classnames';
 import { hasFlag } from 'country-flag-icons';
@@ -103,8 +106,8 @@ export const PersonHeader: React.FC<PersonHeaderProps> = ({ person }) => {
 };
 
 const PinIcon = ({ pinned }: { pinned: boolean }) => (
-  <span
-    className={pinned ? 'fa fa-bookmark text-yellow-500' : 'fa-regular fa-bookmark'}
-    aria-hidden="true"
+  <FontAwesomeIcon
+    icon={pinned ? faBookmark : faBookmarkOutline}
+    className={pinned ? 'text-yellow-500' : undefined}
   />
 );
